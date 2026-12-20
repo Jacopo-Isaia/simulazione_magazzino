@@ -1,7 +1,7 @@
 # Simulazione del personale di magazzino: più dipendenti fissi o interinali?
 
 Questo è il codice di supporto al report *"Dimensionamento del personale di un
-magazzino di dispositivi medici: confronto fra organico stabile e lavoro
+magazzino: confronto fra organico stabile e lavoro
 flessibile"*.
 
 Domanda di partenza: servono **23 persone presenti ogni giorno**, cioè 22
